@@ -1,0 +1,5 @@
+body{font-family:Arial,sans-serif;max-width:900px;margin:auto;padding:20px}
+.row{display:flex;justify-content:space-between;align-items:center;border:1px solid #ccc;padding:10px;margin:8px 0}
+.level{font-weight:bold;width:35%}.drop{width:60%;min-height:36px;border:2px dashed #888;padding:6px}
+.card{background:#2d6cdf;color:#fff;padding:6px 10px;margin:4px;cursor:grab;display:inline-block}
+.buttons{margin-top:20px}
